@@ -47,7 +47,7 @@ jobs:
           haxe -cp commandline -D analyzer-optimize --run Main setup -si --no-gitcheck
       - name: Building the game
         run: |
-          haxelib run lime build linux -DCOMPILE_EXPERIMENTAL
+          haxelib run lime build linux -DCOMPILE_EXPERIMENTAL -DHXCPP_LTO_THIN
       # - name: Tar files
       #   run: tar -zcvf CodenameEngine.tar.gz -C export/release/linux/bin .
       - name: Uploading artifact (executable)
