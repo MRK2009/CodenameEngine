@@ -233,10 +233,9 @@
 		</section>
 
 		<haxedef name="HXCPP_M32" if="32bit"/>
-		<!--C++20 seems doesn't seem to do anything but causes compile warnings-->
-		<!--<haxedef name="HXCPP_CPP20"/>-->
-		<!--<haxedef name="HXCPP_CLANG"/>-->
-		<!--<haxedef name="HXCPP_MSVC"/>-->
+		<haxedef name="HXCPP_CPP20"/>
+		<haxedef name="HXCPP_CLANG"/>
+		<haxedef name="HXCPP_MSVC"/>
 		<haxedef name="HXCPP_GC_BLOCK_16K"/>
 		<!-- Reduces GC Overhead, fast bump allocation -->
 		<haxedef name="HXCPP_GC_NURSERY"/>
